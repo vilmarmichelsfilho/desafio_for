@@ -8,11 +8,16 @@
     */
 
     //Entrada
-
-
+    let distancias = [100, 130, 180, 150];
+    let soma = 0
+    let kmh = 0
     //Processamento
+ for(let distancia of distancias) {
+      soma += distancia
+      kmh = soma / 10
 
-
+ }
+document.write(`a distancia total percorrida foi de ${soma}km <p> a quantidade de quilometros percorridos por hora é de ${kmh}kmh`)
     //Saída
 
 

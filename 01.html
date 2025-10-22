@@ -7,11 +7,18 @@
     */
 
     //ENTRADA
-
-
+     let lista = ['arara', 'para', 'radar', 'tomate', 'osso', 'ana', 'casa', 'ovo'];
+     let palindromos = [];
+     
     //PROCESSAMENTO
-
-
+   for( let letras of lista) {
+    
+        if(Array.from(letras).reverse().join("") === letras) {
+            palindromos.push(letras)
+        }
+      
+   }
+document.write(`a lista dos palindromos é de ${palindromos}`)
     //SAÍDA
 
 </script>
